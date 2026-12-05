@@ -1,0 +1,37 @@
+{
+  "name": "@kirukireuben20-gif/md-notion-sync",
+  "version": "1.0.0",
+  "description": "Bidirectional Markdown ↔ Notion sync tool",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "md-notion-sync": "./dist/cli.js" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["notion", "markdown", "sync", "cli"],
+  "author": "kirukireuben20-gif",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kirukireuben20-gif/md-notion-sync"
+  },
+  "homepage": "https://github.com/kirukireuben20-gif/md-notion-sync#readme",
+  "bugs": {
+    "url": "https://github.com/kirukireuben20-gif/md-notion-sync/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@notionhq/client": "^5.34.0",
+    "front-matter": "^4.0.2",
+    "marked": "^18.4.0"
+  }
+}
